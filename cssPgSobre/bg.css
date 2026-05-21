@@ -1,0 +1,21 @@
+.bg-light{
+  position:fixed;
+  width:500px;
+  height:500px;
+  border-radius:50%;
+  filter:blur(140px);
+  z-index:-1;
+  opacity:0.15;
+}
+
+.one{
+  background:#7c3aed;
+  top:-100px;
+  left:-100px;
+}
+
+.two{
+  background:#ff0055;
+  right:-100px;
+  bottom:-100px;
+}

@@ -1,0 +1,37 @@
+.sidebar{
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100vh;
+  background: #111111;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  padding: 100px 30px;
+  transition: 0.5s;
+  z-index: 999;
+}
+
+
+.sidebar h2{
+  margin-bottom: 40px;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.sidebar nav{
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.sidebar nav a{
+  color: #d0d0d0;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover{
+  color: white;
+  transform: translateX(10px);
+}

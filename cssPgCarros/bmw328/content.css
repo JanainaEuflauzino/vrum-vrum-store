@@ -1,0 +1,17 @@
+.content{
+  margin-top: 120px;
+  margin-bottom: 120px;
+  max-width: 900px;
+}
+
+.content h2{
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.content p{
+  color: #bcbcbc;
+  line-height: 2;
+  margin-bottom: 25px;
+  font-size: 18px;
+}

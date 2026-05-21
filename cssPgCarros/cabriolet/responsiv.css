@@ -1,0 +1,23 @@
+@media(max-width: 900px){
+
+  .hero,
+  .zigzag{
+    flex-direction: column;
+  }
+
+  .hero-text h1{
+    font-size: 52px;
+  }
+
+  .content h2,
+  .zigzag-text h2,
+  .spec-title h2{
+    font-size: 38px;
+  }
+
+  .hero-image img,
+  .zigzag-image img{
+    width: 100%;
+  }
+
+}

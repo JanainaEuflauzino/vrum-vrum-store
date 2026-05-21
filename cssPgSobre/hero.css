@@ -1,0 +1,80 @@
+.hero{
+  min-height:100vh;
+  padding:0 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:80px;
+  flex-wrap:wrap;
+}
+
+.hero-left{
+  flex:1;
+  min-width:320px;
+}
+
+.hero-left span,
+.section-tag,
+.owner-content span,
+.vision-card span{
+  display:inline-block;
+  padding:10px 18px;
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:999px;
+  font-size:12px;
+  letter-spacing:2px;
+  color:#d0d0d0;
+  margin-bottom:25px;
+}
+
+.hero-left h1{
+  font-size:82px;
+  line-height:1;
+  margin-bottom:30px;
+}
+
+.hero-left p{
+  color:#c7c7c7;
+  line-height:2;
+  font-size:18px;
+  max-width:650px;
+  margin-bottom:40px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.hero-buttons a{
+  width:220px;
+  height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:999px;
+  text-decoration:none;
+  transition:0.4s;
+}
+
+.hero-buttons a:first-child{
+  background:white;
+  color:black;
+  font-weight:bold;
+}
+
+.ghost-btn{
+  border:1px solid rgba(255,255,255,0.15);
+  color:white;
+}
+
+.hero-buttons a:hover{
+  transform:translateY(-5px);
+}
+
+.hero-right{
+  position:relative;
+  width:500px;
+  height:500px;
+}

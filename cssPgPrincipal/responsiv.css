@@ -1,0 +1,19 @@
+@media(max-width:900px){
+
+nav{
+    display:none;
+  }
+
+.hero-content h1{
+    font-size:58px;
+  }
+
+.title h2{
+    font-size:40px;
+  }
+
+.card{
+    width:260px;
+  }
+
+}

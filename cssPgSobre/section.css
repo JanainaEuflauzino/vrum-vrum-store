@@ -1,0 +1,59 @@
+section,
+.owner-box{
+  opacity:0;
+  transform:translateY(70px) scale(0.96);
+  filter:blur(4px);
+  animation:surgir linear forwards;
+  animation-timeline:view();
+  animation-range:entry 10% cover 30%;
+}
+
+@keyframes surgir{
+  to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+    filter:blur(0);
+  }
+}
+
+@media(max-width:900px){
+
+  nav{
+    display:none;
+  }
+
+  .hero-left h1,
+  .story h2,
+  .vision-card h2{
+    font-size:48px;
+  }
+
+  .owner-content h3{
+    font-size:38px;
+  }
+
+  .hero-right{
+    width:100%;
+    height:420px;
+  }
+
+  .card-1{
+    width:220px;
+    height:280px;
+  }
+
+  .card-2{
+    width:180px;
+    height:240px;
+  }
+
+  .owner-image img{
+    width:100%;
+    height:auto;
+  }
+
+  .vision-card{
+    padding:50px 35px;
+  }
+
+}

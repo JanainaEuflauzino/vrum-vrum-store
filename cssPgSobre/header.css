@@ -1,0 +1,33 @@
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:25px 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  backdrop-filter:blur(12px);
+  background:rgba(0,0,0,0.2);
+  z-index:1000;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+  letter-spacing:4px;
+}
+
+nav{
+  display:flex;
+  gap:35px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#d0d0d0;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:white;
+}
